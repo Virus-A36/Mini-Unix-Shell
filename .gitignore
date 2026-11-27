@@ -1,0 +1,8 @@
+# Shell history and temporary test files
+.myshell_history
+demo*.txt
+*demo.txt
+note.txt
+
+# Microsoft Word temporary lock files
+~$*.docx
